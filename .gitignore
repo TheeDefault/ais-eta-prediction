@@ -1,0 +1,23 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset and downloaded archives
+data/
+ais_dataset/
+*.zip
+
+# Kaggle credentials and local environment variables
+kaggle.json
+.env
+.env.*
+!.env.example
+
+# Generated models, preprocessing artifacts, and metrics
+*.keras
+*.h5
+*.pkl
+evaluation_metrics.json
